@@ -11,6 +11,7 @@ Every day millions of Indians open their fridge, see a handful of ingredients, a
 NutriChef AI solves this. Tell it what ingredients you have, how much time you have, and your health goal — and it recommends the best matching Indian recipes with full calorie, protein, fat, and carb breakdowns, powered by Retrieval-Augmented Generation.
 
 ---
+<img width="1440" height="808" alt="Screenshot 2026-05-03 at 6 26 21 PM" src="https://github.com/user-attachments/assets/513633ab-881f-4f51-a76d-537cfb26eca2" />
 
 ## Features
 
@@ -261,5 +262,5 @@ Indian-first approach with premium food magazine UI design. Food images per reci
 **Kiran Belsare**
 ALTA School of Technology — AI Builders Fellowship 2026
 Project: NutriChef AI — Final Major Project
-GitHub: https://github.com/KiranBelsare/nutrichef-ai
+GitHub: [https://github.com/KiranBelsare/nutrichef-ai](https://github.com/KiranBelsare/NutriChef-AI.git)
 Built with: Python, FAISS, Sentence Transformers, OpenRouter, Streamlit
